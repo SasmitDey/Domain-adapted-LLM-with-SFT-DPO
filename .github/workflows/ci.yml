@@ -21,7 +21,7 @@ jobs:
         run: pip install -r requirements-dev.txt
       - name: Run Ruff
         run: | 
-        ruff check --output-format=github .
+        ruff check .
         ruff format --check .
 
       - name: Run Bandit
