@@ -8,3 +8,12 @@ repos:
       args: [ --fix ]
     # Run the formatter.
     - id: ruff-format
+
+- repo: https://github.com/pypa/pip-audit
+  rev: v2.10.1
+  hooks:
+    - id: pip-audit
+      args: ["-r", "requirements-dev.txt"]
+
+ci:
+  skip : [pip-audit]
