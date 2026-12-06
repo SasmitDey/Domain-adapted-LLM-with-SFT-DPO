@@ -21,8 +21,8 @@ jobs:
         run: pip install -r requirements-dev.txt
       - name: Run Ruff
         run: | 
-        ruff check .
-        ruff format --check .
+          ruff check .
+          ruff format --check .
 
       - name: Run Bandit
         run: bandit -r . -ll
